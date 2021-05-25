@@ -40,3 +40,15 @@
 - Embeds are added with [embed.ly](http://embed.ly)
 
 ### 8. Production README (0.5 days)
+
+## Bonus Features
+
+### 1. Sharing and Templating (2 days)
+
+- Users can share their document via a public link and choose to allow others to duplicate their document as a template
+- Users can duplicate publicly shared documents
+
+### 2. Comments (2 days)
+
+- Users can add comments to blocks
+- Users can edit, resolve, and delete comments
