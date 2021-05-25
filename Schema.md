@@ -16,8 +16,8 @@
 |--------------|-----------|---------------------------|
 | `id`         | string    | not null, unique, indexed |
 | `type`       | string    | not null                  |
-| `properties` | json      | not null                  |
-| `format`     | json      | not null                  |
+| `properties` | string    | not null                  |
+| `format`     | string    | not null                  |
 | `content`    | array     | not null, indexed         |
 | `parent`     | string    | not null, indexed         |
 | `created_at` | datetime  | not null                  |
@@ -29,8 +29,8 @@
 |--------------|-----------|---------------------------|
 | `id`         | string    | not null, unique, indexed |
 | `type`       | string    | not null                  |
-| `properties` | json      | not null                  |
-| `format`     | json      | not null                  |
+| `properties` | string    | not null                  |
+| `format`     | string    | not null                  |
 | `content`    | array     | not null, indexed         |
 | `parent`     | string    | not null, indexed         |
 | `created_at` | datetime  | not null                  |
@@ -43,7 +43,7 @@
 |--------------|-----------|---------------------------|
 | `id`         | string    | not null, unique, indexed |
 | `type`       | string    | not null                  |
-| `block_id`   | json      | not null                  |
+| `block_id`   | string    | not null                  |
 | `body`       | text      | not null                  |
 | `status`     | string    | not null, indexed         |
 | `content`    | array     | not null, indexed         |
