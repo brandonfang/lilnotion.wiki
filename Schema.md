@@ -10,15 +10,43 @@
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
 
-
 ## `blocks`
 
-
-
+| column name  | data type | details                   |
+|--------------|-----------|---------------------------|
+| `id`         | string    | not null, unique, indexed |
+| `type`       | string    | not null                  |
+| `properties` | json      | not null                  |
+| `format`     | json      | not null                  |
+| `content`    | array     | not null, indexed         |
+| `parent`     | string    | not null, indexed         |
+| `created_at` | datetime  | not null                  |
+| `updated_at` | datetime  | not null                  |
 
 ## `images`
 
-
+| column name  | data type | details                   |
+|--------------|-----------|---------------------------|
+| `id`         | string    | not null, unique, indexed |
+| `type`       | string    | not null                  |
+| `properties` | json      | not null                  |
+| `format`     | json      | not null                  |
+| `content`    | array     | not null, indexed         |
+| `parent`     | string    | not null, indexed         |
+| `created_at` | datetime  | not null                  |
+| `updated_at` | datetime  | not null                  |
 
 
 ## `comments`
+
+| column name  | data type | details                   |
+|--------------|-----------|---------------------------|
+| `id`         | string    | not null, unique, indexed |
+| `type`       | string    | not null                  |
+| `block_id`   | json      | not null                  |
+| `body`       | text      | not null                  |
+| `status`     | string    | not null, indexed         |
+| `content`    | array     | not null, indexed         |
+| `parent`     | string    | not null, indexed         |
+| `created_at` | datetime  | not null                  |
+| `updated_at` | datetime  | not null                  |
