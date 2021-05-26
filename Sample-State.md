@@ -9,7 +9,7 @@
           "title": [["This is the title of my Notion page"]]
         },
         "format": {
-          "page_icon": "✨"
+          "pageIcon": "✨"
         },
         "content": [
           "d3e6abbf-9eb2-4188-be43-c5772630b6e6",
@@ -69,17 +69,17 @@
         "id": "a3066a98-4ef5-4dca-ba00-e35a2412475c",
         "type": "image",
         "properties": {
-          "source": [ [ "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Douglas_Engelbart_in_2008.jpg/220px-Douglas_Engelbart_in_2008.jpg" ] ],
-          "caption": [ [ "This is an image of Doug Engelbart" ] ]
+          "source": [["https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Douglas_Engelbart_in_2008.jpg/220px-Douglas_Engelbart_in_2008.jpg"]],
+          "caption": [["This is an image of Doug Engelbart"]]
         },
         "format": {
-          "block_width": 240,
-          "block_height": 297,
-          "display_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Douglas_Engelbart_in_2008.jpg/220px-Douglas_Engelbart_in_2008.jpg",
-          "block_full_width": false,
-          "block_page_width": false,
-          "block_aspect_ratio": 1.2375,
-          "block_preserve_scale": true
+          "blockWidth": 240,
+          "blockHeight": 297,
+          "displaySource": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Douglas_Engelbart_in_2008.jpg/220px-Douglas_Engelbart_in_2008.jpg",
+          "blockFullWidth": false,
+          "blockPageWidth": false,
+          "blockAspectRatio": 1.2375,
+          "blockPreserveScale": true
         }
       }
     },
@@ -87,7 +87,7 @@
       1: {
         "id": "dc4ebc24-9ada-4a06-9981-1c4faab8793f",
         "type": "comment",
-        "block_id": "d3e6abbf-9eb2-4188-be43-c5772630b6e6",
+        "blockId": "d3e6abbf-9eb2-4188-be43-c5772630b6e6",
         "body": "This is comment on a text block.",
         "status": [["Open"]],
         "content": [],
