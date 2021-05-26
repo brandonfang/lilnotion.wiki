@@ -43,12 +43,19 @@
 
 ## Bonus Features
 
-### 1. Sharing and Templating (2 days)
+### 1. Collections and Views (3 days)
+
+- Collections allow users to create and see blocks in a structured way
+- A collection provides the schema for the blocks
+- A view defines how to query and display the blocks
+- Types of views include Table, Board, List, and Calendar
+
+### 2. Sharing and Templating (2 days)
 
 - Users can share their document via a public link and choose to allow others to duplicate their document as a template
 - Users can duplicate publicly shared documents
 
-### 2. Comments (2 days)
+### 3. Comments (2 days)
 
 - Users can add comments to blocks
 - Users can edit, resolve, and delete comments
