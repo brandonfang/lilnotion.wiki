@@ -20,7 +20,7 @@
 - `GET /api/blocks/:id` - Return a block
 - `POST /api/blocks` - Create a block
 - `PATCH /api/blocks/:id` - Edit a block
-- `DELETE /api/blocks/:id` - Delete a block
+- `DELETE /api/blocks/:id` - Delete a block (and its children blocks)
 
 ### `images`
 
