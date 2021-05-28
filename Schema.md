@@ -10,6 +10,8 @@
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
 
+Each `user` has many `blocks`, `images`, and `comments`
+
 ## `blocks`
 
 | column name  | data type | details                   |
@@ -22,6 +24,8 @@
 | `parent`     | string    | not null, indexed         |
 | `created_at` | datetime  | not null                  |
 | `updated_at` | datetime  | not null                  |
+
+Each `block` belongs to a `user`
 
 ## `images`
 
@@ -36,6 +40,7 @@
 | `created_at` | datetime  | not null                  |
 | `updated_at` | datetime  | not null                  |
 
+Each `image` belongs to a `user`
 
 ## `comments`
 
@@ -50,3 +55,5 @@
 | `parent`     | string    | not null, indexed         |
 | `created_at` | datetime  | not null                  |
 | `updated_at` | datetime  | not null                  |
+
+Each `comment` belongs to a `user`
