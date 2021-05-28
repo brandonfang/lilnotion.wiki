@@ -7,7 +7,7 @@
     - `SessionForm`
 - `/logout`
     - `LogoutForm`
-- `/:username/:blockid`
+- `/:workspaceName/:blockId`
     - `Navbar`
         - `ChirpIndexItem`
     - `Sidebar`
