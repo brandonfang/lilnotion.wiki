@@ -1,0 +1,24 @@
+- `/`
+    - `Navbar`
+    - `Home`
+- `/login`
+    - `SessionForm`
+- `/signup`
+    - `SessionForm`
+- `/logout`
+    - `LogoutForm`
+- `/:username/:blockid`
+    - `Navbar`
+        - `ChirpIndexItem`
+    - `Sidebar`
+        - `SidebarHeader`
+        - `SidebarContent`
+        - `SidebarFooter`
+    - `Editor`
+        - `Header`
+            - `Cover`
+            - `Icon`
+            - `Title`
+        - `EditorMain`
+            - `Blocks`
+            - `BlocksSuggestions`
