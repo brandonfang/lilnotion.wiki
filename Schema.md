@@ -1,14 +1,14 @@
 ## `users`
 
-| column name      | data type | details                        |
-|------------------|-----------|--------------------------------|
-| `id`             | integer   | not null, primary key, indexed |
-| `username`       | string    | not null, unique, indexed      |
-| `email`          | string    | not null, unique, indexed      |
-| `password_digest`| string    | not null                       |
-| `session_token`  | string    | not null, unique, index        |
-| `created_at`     | datetime  | not null                       |
-| `updated_at`     | datetime  | not null                       |
+| column name      | data type | details                               |
+|------------------|-----------|---------------------------------------|
+| `id`             | integer   | not null, unique, indexed             |
+| `username`       | string    | not null, primary key, unique, indexed|
+| `email`          | string    | not null, unique, indexed             |
+| `password_digest`| string    | not null                              |
+| `session_token`  | string    | not null, unique, index               |
+| `created_at`     | datetime  | not null                              |
+| `updated_at`     | datetime  | not null                              |
 
 Each `user` has many `blocks`, `images`, and `comments`
 
