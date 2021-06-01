@@ -1,3 +1,5 @@
+lilNotion, a [Notion](https://www.notion.so/) clone, is an all-in-one workspace that allows users to create rich-text notes, tasks, and wikis in a flexible format. Users can write seamlessly with different data types, drag and drop blocks to rearrange information, and share documents with others.
+
 ### 1. Hosting on Heroku (0.5 days)
 
 ### 2. New account creation, user authentication, and demo user (1.5 days)
@@ -15,7 +17,7 @@
 
 ### 4. Rendering types (2 days)
 
-- Every block has a type property which defines how it is displayed
+- Every block has a type property that defines how it is displayed
 - The type and the attributes of the block together define how it is rendered
 - The appearance of a block will be changed using React and CSS
 - The block JSON will be unchanged except for the type property
