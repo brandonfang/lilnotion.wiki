@@ -60,7 +60,7 @@
 | `properties`  | string    | not null                              |
 | `format`      | string    | not null                              |
 | `content`     | json      | not null, indexed                     |
-| `parent`      | string    | not null, indexed                     |
+| `parent`      | uuid.     | not null, indexed, foreign key        |
 | `created_at`  | datetime  | not null                              |
 | `updated_at`  | datetime  | not null                              |
 
