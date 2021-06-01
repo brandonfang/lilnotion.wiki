@@ -9,13 +9,18 @@ lilNotion, a [Notion](https://www.notion.so/) clone, is an all-in-one workspace 
 - Users cannot access the editor without logging in
 - Splash page
 
-### 3. Blocks (2 days)
+### 3. Workspaces (1 day)
+
+- Workspaces are groups of users
+- Resources can be shared in a workspace
+
+### 4. Blocks (2 days)
 
 - Users can create, edit, and delete blocks
 - Users can duplicate blocks
 - Users can change a block's type (H1, paragraph, bulleted list, etc.)
 
-### 4. Rendering types (2 days)
+### 5. Rendering types (2 days)
 
 - Every block has a type property that defines how it is displayed
 - The type and the attributes of the block together define how it is rendered
@@ -23,25 +28,25 @@ lilNotion, a [Notion](https://www.notion.so/) clone, is an all-in-one workspace 
 - The block JSON will be unchanged except for the type property
 - Basic blocks to implement: Text, H1, H2, H3, Bulleted List, Numbered Lists, Quote, Divider, Callout, Code
 
-### 5. Drag and drop (2 days)
+### 6. Drag and drop (2 days)
 
 - Users can freely drag and drop blocks
 - Users can nest blocks inside of other blocks
 - To nest block A inside of block B, block A is added to block B's `content` array, and block B is set as block A's `parent` property
 
-### 6. Rich text editing (2 days)
+### 7. Rich text editing (2 days)
 
 - Users can edit text bold, italicize, underline text
 - Toolbar to allow the user to update the appearance of text
 - Tooltips inform users of the possible text formatting options
 
-### 7: Images and embeds (2 days)
+### 8: Images and embeds (2 days)
 
 - Users can add images to their documents
 - Users can embed rich media from other websites into their document
 - Embeds are added with [embed.ly](http://embed.ly)
 
-### 8. Production README (0.5 days)
+### 9. Production README (0.5 days)
 
 ## Bonus Features
 
