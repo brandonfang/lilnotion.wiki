@@ -52,7 +52,7 @@ Each `workspace` has many `blocks`
 | `created_at` | datetime  | not null                  |
 | `updated_at` | datetime  | not null                  |
 
-Each `block` belongs to a `user`
+Each `block` belongs to a `workspace`
 
 ## `images`
 
