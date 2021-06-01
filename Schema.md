@@ -83,16 +83,16 @@
 
 ## `comments`
 
-| column name  | data type | details                   |
-|--------------|-----------|---------------------------|
-| `id`         | string    | not null, unique, indexed |
-| `type`       | string    | not null                  |
-| `block_id`   | string    | not null                  |
-| `body`       | text      | not null                  |
-| `status`     | string    | not null, indexed         |
-| `content`    | array     | not null, indexed         |
-| `parent`     | string    | not null, indexed         |
-| `created_at` | datetime  | not null                  |
-| `updated_at` | datetime  | not null                  |
+| column name  | data type | details                                |
+|--------------|-----------|----------------------------------------|
+| `id`         | uuid      | not null, unique, indexed, primary key |
+| `type`       | string    | not null                               |
+| `block_id`   | uuid      | not null                               |
+| `body`       | text      | not null                               |
+| `status`     | string    | not null, indexed                      |
+| `content`    | array     | not null, indexed                      |
+| `parent`     | uuid      | not null, indexed                      |
+| `created_at` | datetime  | not null                               |
+| `updated_at` | datetime  | not null                               |
 
 - Each `comment` belongs to a `user`
