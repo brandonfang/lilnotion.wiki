@@ -6,8 +6,7 @@
 
 ### `users`
 
-- `GET /api/users` - returns the user information for a search
-- `POST /api/users` - sign up
+- `POST /api/users` - Sign up
 
 ### `sessions`
 
