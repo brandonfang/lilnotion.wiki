@@ -66,3 +66,8 @@ lilNotion, a [Notion](https://www.notion.so/) clone, is an all-in-one workspace 
 
 - Users can add comments to blocks
 - Users can edit, resolve, and delete comments
+
+### 4. Responsiveness (2 days)
+
+- Make the website responsive on all screen sizes
+- Make mobile navbars and menus
