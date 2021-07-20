@@ -56,7 +56,7 @@
 |---------------|-----------|---------------------------------------|
 | `id`          | uuid      | not null, unique, indexed, primary key|
 | `workspace_id`| uuid      | not null, unique, indexed, foreign key|
-| `block_ type` | string    | not null                              |
+| `block_type`  | string    | not null                              |
 | `properties`  | string    | not null                              |
 | `format`      | string    | not null                              |
 | `content`     | json      | not null, indexed                     |
